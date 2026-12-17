@@ -3,3 +3,5 @@ project182-backup-*.json
 .env.*
 .DS_Store
 node_modules/
+dist/
+.openai/hosting.json

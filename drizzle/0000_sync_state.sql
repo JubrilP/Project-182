@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS project182_state (
+  user_id TEXT PRIMARY KEY NOT NULL,
+  revision INTEGER NOT NULL DEFAULT 1,
+  state TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);
