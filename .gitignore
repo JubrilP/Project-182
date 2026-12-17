@@ -1,0 +1,5 @@
+project182-backup-*.json
+.env
+.env.*
+.DS_Store
+node_modules/
